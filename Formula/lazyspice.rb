@@ -1,7 +1,6 @@
 class Lazyspice < Formula
   desc "Terminal UI for git-spice"
   homepage "https://github.com/brecke/lazyspice"
-  version "0.2.0"
   license "MIT"
 
   on_macos do
