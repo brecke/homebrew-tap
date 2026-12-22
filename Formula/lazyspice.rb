@@ -5,23 +5,23 @@ class Lazyspice < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/brecke/lazyspice/releases/download/v0.3.0/lazyspice_v0.3.0_darwin_arm64.tar.gz"
-      sha256 "ac51ca5981d3d879aa49b73fd6e2acddbab8aa2e80d66c65013cdc68bd0b964c"
+      url "https://github.com/brecke/lazyspice/releases/download/v0.4.0/lazyspice_v0.4.0_darwin_arm64.tar.gz"
+      sha256 "564eafecd9b8b6cc761b919a7a7d32ac0fd9f37a016a1c48df1542240ddcc8bc"
     end
     on_intel do
-      url "https://github.com/brecke/lazyspice/releases/download/v0.3.0/lazyspice_v0.3.0_darwin_amd64.tar.gz"
-      sha256 "9d1923d1ba2ea0eef3096eab6e89bc447736bbf5626aa2f5977a3c9f19c4b2d5"
+      url "https://github.com/brecke/lazyspice/releases/download/v0.4.0/lazyspice_v0.4.0_darwin_amd64.tar.gz"
+      sha256 "6bf24422810ec0544245b2bac6f86529d3e89a494eaaf34dcc118d9fcd6359bf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/brecke/lazyspice/releases/download/v0.3.0/lazyspice_v0.3.0_linux_arm64.tar.gz"
-      sha256 "9238a3cb901a12462c99052e6909f4d131c2611f4a15a0039b7e06d196403b0a"
+      url "https://github.com/brecke/lazyspice/releases/download/v0.4.0/lazyspice_v0.4.0_linux_arm64.tar.gz"
+      sha256 "9bf16c091ad9f673dae04ab26e6755d57c0e3b2b4a306f100bfb0f9b15bc830c"
     end
     on_intel do
-      url "https://github.com/brecke/lazyspice/releases/download/v0.3.0/lazyspice_v0.3.0_linux_amd64.tar.gz"
-      sha256 "f096fc8d29d9e1144a3a41855e9d0f2c719f822d3b23b6397d63667601cf94d5"
+      url "https://github.com/brecke/lazyspice/releases/download/v0.4.0/lazyspice_v0.4.0_linux_amd64.tar.gz"
+      sha256 "b4f6e51aa1b17156e81e7cbb857af08482d90df2a8e016046d716b07510f158a"
     end
   end
 
