@@ -4,8 +4,6 @@ class Lazyspice < Formula
   version "0.2.0"
   license "MIT"
 
-  depends_on "git-spice"
-
   on_macos do
     on_arm do
       url "https://github.com/brecke/lazyspice/releases/download/v0.2.0/lazyspice_v0.2.0_darwin_arm64.tar.gz"
@@ -30,6 +28,11 @@ class Lazyspice < Formula
 
   def install
     bin.install "lazyspice"
+  end
+
+  # Not a depends_on: that would install a second git-spice over one from its cask, mise or go install.
+  def caveats
+    "lazyspice needs git-spice on your PATH: brew install git-spice"
   end
 
   test do
